@@ -15,8 +15,8 @@ th,td{text-align:left;vertical-align:top;padding:10px 12px 10px 0;border-bottom:
 @media(max-width:600px){thead{display:none}tr{display:block;padding:12px 0;border-bottom:1px solid var(--line)}td{display:block;border:0;padding:2px 0}td:first-child{font-weight:600}td::before{content:attr(data-l);color:var(--dim);font-weight:400;margin-right:.5em}td:first-child::before{content:none}}
 </style></head><body><main>
 <h1>星聯星 隱私權政策</h1>
-<p class="dim">生效日期：2026 年 12 月 23 日</p>
-<p>星聯星是個人用的知識庫 App，由張駿宇開發。你的資料存在自己的手機上，我們沒有伺服器收你的內容，也看不到你收了什麼。App 沒有廣告，不追蹤你，也不賣資料。</p>
+<p class="dim">生效日期：2026 年 12 月 24 日</p>
+<p>星聯星是個人用的知識庫 App，由張駿宇開發。你的資料存在自己的手機上。除了你自己按下送出的回報，你的內容不會送到我們這裡，我們也看不到你收了什麼。App 沒有廣告，不追蹤你，也不賣資料。</p>
 <h2>App 會處理哪些資料</h2>
 <ul><li>你分享或輸入的文字、網址、截圖、照片和備註</li><li>手機從你分享的網址讀到的網頁內文</li><li>你問知識庫的問題，和 AI 的回答</li><li>你設定的「常出現的人」名單</li><li>別人傳給你、你按下加入的分享檔</li><li>你自己填的 AI 金鑰，加密存在手機上，不會進備份</li></ul>
 <p>截圖裡的字由手機辨識，辨識時圖片不會離開手機。解鎖加密星用的是系統的指紋、臉部或螢幕鎖，App 拿不到這些資料。</p>
@@ -28,8 +28,10 @@ th,td{text-align:left;vertical-align:top;padding:10px 12px 10px 0;border-bottom:
 <tr><td>你分享一個網址</td><td data-l="送什麼：">那個網址的讀取請求。網站會看到你的 IP 位址，和請求來自星聯星</td><td data-l="送給誰：">那個網站</td></tr>
 <tr><td>你連結 Google 帳號並備份</td><td data-l="送什麼：">用你的密碼加密的備份檔</td><td data-l="送給誰：">你自己的 Google 雲端硬碟</td></tr>
 <tr><td>你把星做成檔案傳給別人</td><td data-l="送什麼：">你選的星的標題、連結、摘要、標籤和整理好的內容；沒有連結的文字，連原文一起。備註、評分、進度、照片和截圖不會傳。寄出前你可以先看過</td><td data-l="送給誰：">你選的人，經過你用來傳的 App（例如 LINE）</td></tr>
+<tr><td>你回報 AI 寫的內容</td><td data-l="送什麼：">你選的原因、補充的話、AI 寫的那段文字（可以不附）、是哪一家 AI、App 版本。AI 寫的文字裡可能有你的資料，送出前畫面會顯示全部內容</td><td data-l="送給誰：">我們。先到我們放在 Cloudflare 的伺服器，再轉寄到我們的 Gmail 信箱</td></tr>
 <tr><td>你寄回報信</td><td data-l="送什麼：">出錯的步驟、時間、App 版本、手機型號。寄出前你可以先看過</td><td data-l="送給誰：">我們</td></tr></tbody></table>
-<p>AI 的內容從手機直接送到那家公司，用的是你自己的金鑰，不經過我們。這些公司可能在台灣以外的地方處理資料。</p>
+<p>回報只在你按下「送出回報」時送一次。伺服器轉寄後不留內容，也不記你的 IP 位址，不過連線時 Cloudflare 會看到。回報不帶你的身分，也不帶裝置資訊。</p>
+<p>交給 AI 的內容從手機直接送到那家公司，用的是你自己的金鑰，不經過我們。這些公司可能在台灣以外的地方處理資料。</p>
 <h2>送給 AI 之前的保護</h2>
 <ul><li>每一家 AI 第一次使用前，App 會先說明並問你同意。沒同意就不送，也可以隨時在「設定 → 隱私」收回。</li>
 <li>電話、Email、證件號碼和卡號，以及你自己寫的內容裡的日期和地址，會先在手機換成代號。你可以在設定關掉這項保護。</li>
@@ -46,9 +48,9 @@ th,td{text-align:left;vertical-align:top;padding:10px 12px 10px 0;border-bottom:
 <h2>你的 Google 帳號</h2>
 <p>App 只要求存取 Google 雲端硬碟裡給星聯星專用的隱藏資料夾，用來放加密備份，看不到你雲端硬碟的其他檔案。我們不會把從 Google 取得的資料用在其他地方。App 使用從 Google API 取得的資料時，會遵守 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API 服務使用者資料政策</a>，包括其中的限制使用規定。</p>
 <h2>資料留多久、怎麼刪</h2>
-<ul><li>手機上的資料會留到你刪除為止，送出紀錄也是。</li><li>刪除一顆星，會連同它的修改紀錄和送出紀錄裡的內容一起刪掉。</li><li>移除 App，手機上的資料會全部刪除。</li><li>雲端硬碟只留最新 3 份備份。可以在 Google 雲端硬碟「設定 → 管理應用程式」刪掉。你另外存的備份檔要自己刪。</li></ul>
+<ul><li>手機上的資料會留到你刪除為止，送出紀錄也是。</li><li>刪除一顆星，會連同它的修改紀錄和送出紀錄裡的內容一起刪掉。</li><li>移除 App，手機上的資料會全部刪除。</li><li>雲端硬碟只留最新 3 份備份。可以在 Google 雲端硬碟「設定 → 管理應用程式」刪掉。你另外存的備份檔要自己刪。</li><li>你送出的回報和寄給我們的信，在我們的信箱留約 90 天，之後刪掉。想提早刪掉，寄信告訴我們大概的送出時間和內容，因為回報上沒有你的身分，我們要靠這些才找得到。</li></ul>
 <h2>安全</h2>
-<p>和 AI 公司、Google 之間的連線都有加密。金鑰存在 Android 的安全儲存區。備份檔用你設的密碼加密，忘記密碼我們也打不開。傳給別人的分享檔沒有加密，拿到檔案的人都打得開，傳出去就收不回來。</p>
+<p>和 AI 公司、Google、我們的伺服器之間的連線都有加密。金鑰存在 Android 的安全儲存區。備份檔用你設的密碼加密，忘記密碼我們也打不開。傳給別人的分享檔沒有加密，拿到檔案的人都打得開，傳出去就收不回來。</p>
 <h2>你的權利</h2>
 <p>你可以在 App 裡查看、修改、匯出和刪除自己的資料，也可以隨時收回同意。不同意用 AI，仍然可以收藏、搜尋和備份，只是沒有自動整理。</p>
 <h2>年齡</h2><p>App 不是給未滿 18 歲的人用的。</p>
